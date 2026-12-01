@@ -79,8 +79,8 @@ fun_fact: >
 
 <br/>
 
-- Currently building: **AI Agents & No-Code Automations**</br></br>
-- Exploring: **LLMs, RAG, and AWS Cloud**</br></br>
+- Currently building: **Backend projects and Development**</br></br>
+- Exploring: **LLMs, RAG, and AWS Cloud,CNN,ML,DL**</br></br>
 - Open to **Open Source Contributions & Collaborations**</br></br>
 - **2026 Goal**: Land my first full-time role in **AI/ML**</br></br>
 - Interests: **How AI is changing everything — and how I can build it first!**</br></br>
