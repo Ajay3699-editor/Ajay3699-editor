@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="520" alt="Animated Hello" />
+</div>
+
 <h1 align="center">Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" height="32" alt="Waving hand" />, I am Ajay Babu Kante</h1>
 
 <div align="center">
@@ -89,7 +93,7 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 
 <br />
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Section divider" />
 
 <!-- ===================== TYPING INTRODUCTION & ABOUT ME ===================== -->
 ## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&width=580&lines=Software+Engineer+%40+DataPoint+IT;Django+%26+Full+Stack+Web+Developer;Building+AI+Agents%2C+RAG+%26+Automations;Documenting+Django+From+Scratch)](https://git.io/typing-svg)
@@ -170,9 +174,9 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 <h2 align="center"><b><i><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32" alt="Fire icon" /> Contribution Stack</i></b></h2>
 
 <p align="center">
-  <img align="left" src="https://raw.githubusercontent.com/Ajay3699-editor/Ajay3699-editor/main/assets/doom.gif" width="110px" height="145px" alt="Doctor Doom left" />
+  <img align="left" src="https://media.tenor.com/l6hqyRVn4cwAAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Doctor Strange left" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Ajay3699-editor&theme=tokyonight&hide_border=true&card_width=520&card_height=210" alt="GitHub Streak Stats" />
-  <img align="right" src="https://media.tenor.com/mmlF_mTw310AAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Scarlet Witch right" />
+  <img align="right" src="https://media.tenor.com/mmlF_mTw310AAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Doctor Strange right" />
 </p>
 
 <br clear="both" />
@@ -181,7 +185,7 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
   <img width="65%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ajay3699-editor&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Gradient section divider" />
 
 <!-- ===================== FOOTER / LAST SPIDER-MAN GIF & CONNECT ===================== -->
 <p align="center">
