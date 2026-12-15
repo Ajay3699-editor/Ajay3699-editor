@@ -109,11 +109,11 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 
 ---
 
-<!-- ===================== TECH STACK SECTION ===================== -->
+<!-- ===================== TECH STACK SECTION (WITH SPIDER-MAN EFFECT) ===================== -->
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="27" alt="Tech stack icon" /> <i>Tech Stack & Tools</i>
 
 <p align="right">
-  <img align="right" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="320px" alt="Coding workspace animation" />
+  <img align="right" src="https://media.tenor.com/fOD0TBLKQg8AAAAi/spider-man-no-way-home-marvel-studios.gif" width="40%" alt="Spider-Man No Way Home effect" />
 </p>
 
 #### 🤖 AI / ML & Data Science
@@ -183,9 +183,12 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 
 ---
 
-<!-- ===================== FOOTER / CONNECT ===================== -->
+<!-- ===================== FOOTER / LAST SPIDER-MAN GIF & CONNECT ===================== -->
+<p align="center">
+  <img align="center" src="https://media.tenor.com/ivIQbWI5qe8AAAAi/spider-man-no-way-home-marvel-studios.gif" width="300px" alt="Spider-Man No Way Home closing animation" />
+</p>
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/214644145-264f4759-7633-441e-9d67-d8dda9d50d26.gif" width="90" alt="Connect animation" />
   <p>
     <em><b>I love connecting with fellow builders & engineers</b> — feel free to explore my <a href="https://github.com/Ajay3699-editor?tab=repositories">repositories</a> or reach out via <a href="mailto:ajaybabukante3699@gmail.com">email</a> or <a href="https://www.linkedin.com/in/ajaybabu-kante/">LinkedIn</a>!</em>
   </p>
