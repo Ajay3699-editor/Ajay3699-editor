@@ -170,7 +170,7 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 <h2 align="center"><b><i><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32" alt="Fire icon" /> Contribution Stack</i></b></h2>
 
 <p align="center">
-  <img align="left" src="https://media.tenor.com/l6hqyRVn4cwAAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Doctor Strange left" />
+ <img align ="left" src="https://media.tenor.com/i-0E4N46o3AAAAAj/doctor-doom-marvel-comics-dr-doom-msf-marvel-strike-force.gif" width="110px" height="145px" alt="Doctor Doom" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Ajay3699-editor&theme=tokyonight&hide_border=true&card_width=520&card_height=210" alt="GitHub Streak Stats" />
   <img align="right" src="https://media.tenor.com/mmlF_mTw310AAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Doctor Strange right" />
 </p>
