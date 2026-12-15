@@ -168,11 +168,18 @@ Based in <b>Hyderabad, India</b> · Previously <b>AI Annotation Intern</b>. <br 
 
 <!-- ===================== CONTRIBUTION STACK & ANALYTICS (WITH DR. DOOM GIFS) ===================== -->
 <h2 align="center"><b><i><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32" alt="Fire icon" /> Contribution Stack</i></b></h2>
+
 <p align="center">
-  <img align="left" src="https://media.tenor.com/i-0E4N46o3AAAAAj/doctor-doom-marvel-comics-dr-doom-msf-marvel-strike-force.gif" width="110px" height="145px" alt="Doctor Doom" />
+  <img align="left" src="https://raw.githubusercontent.com/Ajay3699-editor/Ajay3699-editor/main/assets/doom.gif" width="110px" height="145px" alt="Doctor Doom left" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Ajay3699-editor&theme=tokyonight&hide_border=true&card_width=520&card_height=210" alt="GitHub Streak Stats" />
-  <img align="right" src="https://media.tenor.com/mmlF_mTw310AAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Doctor Strange right" />
+  <img align="right" src="https://media.tenor.com/mmlF_mTw310AAAAj/doctor-strange-in-the-multiverse-of-madness-doctor-strange.gif" width="110px" height="145px" alt="Scarlet Witch right" />
 </p>
+
+<br clear="both" />
+
+<p align="center">
+  <img width="65%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ajay3699-editor&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
+</p>>
 
 <br clear="both" />
 
